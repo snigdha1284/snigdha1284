@@ -6,7 +6,7 @@
 ---
 
 ### 👩‍💻 About Me
-- 🎓 Pre-final year **CSE student at KIIT University**
+- 🎓 Final year **CSE student at KIIT University**
 - 💻 Building **full-stack applications (MERN)**
 - ☁️ Exploring **AWS, Cloud Automation & Machine Learning**
 - 📈 Practicing **Data Structures & Algorithms**
